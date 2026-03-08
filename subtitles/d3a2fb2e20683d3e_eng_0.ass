@@ -1,0 +1,233 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 720
+PlayResY: 574
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:27.57,0:01:29.89,Default,,0,0,0,,The Trix use the power\Nof the Dragon's Flame,
+Dialogue: 0,0:01:29.97,0:01:31.29,Default,,0,0,0,,that they stole from Bloom
+Dialogue: 0,0:01:31.37,0:01:33.41,Default,,0,0,0,,to conquer Cloud Tower first,
+Dialogue: 0,0:01:33.49,0:01:36.45,Default,,0,0,0,,and then to attack\NAlfea and Red Fountain.
+Dialogue: 0,0:01:36.53,0:01:40.05,Default,,0,0,0,,The first attack fails thanks\Nto the courage of the Specialists.
+Dialogue: 0,0:01:40.13,0:01:41.21,Default,,0,0,0,,During one attack,
+Dialogue: 0,0:01:41.29,0:01:43.77,Default,,0,0,0,,Sky finally leaves selfish Diaspro,
+Dialogue: 0,0:01:43.85,0:01:47.93,Default,,0,0,0,,while Riven finally realises\Nthat Darcy has been using him.
+Dialogue: 0,0:02:05.61,0:02:09.93,Default,,0,0,0,,Your pathetic, little magic schools\Nwill soon cease to exist.
+Dialogue: 0,0:02:10.01,0:02:11.93,Default,,0,0,0,,We have supreme power,
+Dialogue: 0,0:02:12.01,0:02:13.93,Default,,0,0,0,,and we will stop at nothing...
+Dialogue: 0,0:02:14.01,0:02:17.21,Default,,0,0,0,,to obtain full control\Nof the Magic Dimension!
+Dialogue: 0,0:02:17.29,0:02:19.65,Default,,0,0,0,,You have twelve hours to\Nsurrender...
+Dialogue: 0,0:02:19.73,0:02:21.85,Default,,0,0,0,,or face total annihilation.
+Dialogue: 0,0:02:21.93,0:02:24.33,Default,,0,0,0,,Resistance is futile!
+Dialogue: 0,0:02:24.41,0:02:26.09,Default,,0,0,0,,ICY LAUGHS
+Dialogue: 0,0:02:29.21,0:02:31.73,Default,,0,0,0,,They're totally insane!
+Dialogue: 0,0:02:31.81,0:02:34.89,Default,,0,0,0,,Yes. Those three witches\Nare exactly like their ancestors.
+Dialogue: 0,0:02:34.97,0:02:37.61,Default,,0,0,0,,Except that their ancestors\Ncould never have obtained
+Dialogue: 0,0:02:37.69,0:02:39.73,Default,,0,0,0,,the power of the Dragon Flame.
+Dialogue: 0,0:02:39.81,0:02:42.77,Default,,0,0,0,,Mmm. We'll have to work together.
+Dialogue: 0,0:02:42.85,0:02:45.73,Default,,0,0,0,,I'll go back to Red Fountain\Nand organize a defense strategy.
+Dialogue: 0,0:02:45.81,0:02:47.45,Default,,0,0,0,,We've got to act quickly!
+Dialogue: 0,0:03:08.01,0:03:09.37,Default,,0,0,0,,DARCY SNIGGERS
+Dialogue: 0,0:03:12.33,0:03:14.61,Default,,0,0,0,,My sweet, itsy bitsy babies,
+Dialogue: 0,0:03:14.69,0:03:16.17,Default,,0,0,0,,you've come back to mama!
+Dialogue: 0,0:03:16.25,0:03:18.29,Default,,0,0,0,,What is it, my little urchins?
+Dialogue: 0,0:03:18.37,0:03:19.85,Default,,0,0,0,,Wanna play?
+Dialogue: 0,0:03:19.93,0:03:21.45,Default,,0,0,0,,I dunno.
+Dialogue: 0,0:03:21.53,0:03:23.09,Default,,0,0,0,,I don't like this.
+Dialogue: 0,0:03:24.29,0:03:26.97,Default,,0,0,0,,PEPE GULPS AND TREMBLES
+Dialogue: 0,0:03:28.13,0:03:30.57,Default,,0,0,0,,This is no place for us anymore.
+Dialogue: 0,0:03:42.73,0:03:45.93,Default,,0,0,0,,The witches are planning\Nan attack against us.
+Dialogue: 0,0:03:47.69,0:03:50.09,Default,,0,0,0,,They're doing\Nwhat their ancestors did.
+Dialogue: 0,0:03:50.17,0:03:52.61,Default,,0,0,0,,Back then,\Nthey had seriously jeopardized
+Dialogue: 0,0:03:52.69,0:03:54.49,Default,,0,0,0,,the dimension's balance of power.
+Dialogue: 0,0:03:54.57,0:03:56.77,Default,,0,0,0,,And now,\Nanother generation of witches
+Dialogue: 0,0:03:56.85,0:03:58.33,Default,,0,0,0,,has taken up the fight.
+Dialogue: 0,0:03:58.41,0:03:59.41,Default,,0,0,0,,And this time,
+Dialogue: 0,0:03:59.49,0:04:02.69,Default,,0,0,0,,they possess a weapon\Ntheir ancestors did not:
+Dialogue: 0,0:04:02.77,0:04:03.89,Default,,0,0,0,,your power.
+Dialogue: 0,0:04:03.97,0:04:06.93,Default,,0,0,0,,And that makes them\Nutterly invincible.
+Dialogue: 0,0:04:07.01,0:04:08.25,Default,,0,0,0,,Bloom,
+Dialogue: 0,0:04:08.33,0:04:09.89,Default,,0,0,0,,listen carefully.
+Dialogue: 0,0:04:09.97,0:04:11.37,Default,,0,0,0,,At this point in time,
+Dialogue: 0,0:04:11.45,0:04:14.93,Default,,0,0,0,,the only thing for you to do\Nis to go back to Domino.
+Dialogue: 0,0:04:16.05,0:04:18.85,Default,,0,0,0,,To Domino? Uh, but why?
+Dialogue: 0,0:04:18.93,0:04:21.13,Default,,0,0,0,,Because it was their three ancestors
+Dialogue: 0,0:04:21.21,0:04:23.41,Default,,0,0,0,,who destroyed your birthplace,\NBloom.
+Dialogue: 0,0:04:23.49,0:04:25.01,Default,,0,0,0,,They eradicated your kingdom.
+Dialogue: 0,0:04:25.09,0:04:27.89,Default,,0,0,0,,And now, Icy, Darcy and Stormy
+Dialogue: 0,0:04:27.97,0:04:30.49,Default,,0,0,0,,are following\Nin their evil footsteps.
+Dialogue: 0,0:04:32.49,0:04:34.09,Default,,0,0,0,,And I'm thinking that,
+Dialogue: 0,0:04:34.17,0:04:38.41,Default,,0,0,0,,perhaps... somewhere in the remnants\Nof the Royal Palace...
+Dialogue: 0,0:04:39.85,0:04:42.41,Default,,0,0,0,,you might be able to find a clue,
+Dialogue: 0,0:04:42.49,0:04:45.25,Default,,0,0,0,,a shred of evidence,\Nsomething, anything,
+Dialogue: 0,0:04:45.33,0:04:48.33,Default,,0,0,0,,that could help you\Nregain what you've lost:
+Dialogue: 0,0:04:48.41,0:04:50.21,Default,,0,0,0,,the Dragon Flame.
+Dialogue: 0,0:05:00.65,0:05:02.01,Default,,0,0,0,,BLOOM SIGHS
+Dialogue: 0,0:05:02.09,0:05:04.49,Default,,0,0,0,,Bloom, you are our only chance.
+Dialogue: 0,0:05:04.57,0:05:05.93,Default,,0,0,0,,In that case,
+Dialogue: 0,0:05:06.01,0:05:07.17,Default,,0,0,0,,we'll go with you.
+Dialogue: 0,0:05:07.25,0:05:09.65,Default,,0,0,0,,Absolutely. You can count on us.
+Dialogue: 0,0:05:09.73,0:05:12.89,Default,,0,0,0,,As if we'd\Nlet you go by yourself!
+Dialogue: 0,0:05:12.97,0:05:15.29,Default,,0,0,0,,Ohh...Thanks, girls.
+Dialogue: 0,0:05:34.81,0:05:36.93,Default,,0,0,0,,Alright, everybody.
+Dialogue: 0,0:05:37.01,0:05:38.97,Default,,0,0,0,,You all set and ready to begin?
+Dialogue: 0,0:05:42.81,0:05:43.93,Default,,0,0,0,,Huh!
+Dialogue: 0,0:05:44.01,0:05:46.97,Default,,0,0,0,,Now listen, girls. I've done\Na complete overhaul of the system
+Dialogue: 0,0:05:47.05,0:05:48.41,Default,,0,0,0,,and in a few seconds...
+Dialogue: 0,0:05:48.49,0:05:52.21,Default,,0,0,0,,the simulator will create\Na multi-dimensional corridor
+Dialogue: 0,0:05:52.29,0:05:55.01,Default,,0,0,0,,which will take you\Ndirectly to Domino.
+Dialogue: 0,0:06:15.45,0:06:17.09,Default,,0,0,0,,Now remember,
+Dialogue: 0,0:06:17.17,0:06:18.89,Default,,0,0,0,,this time, it's for real!
+Dialogue: 0,0:06:18.97,0:06:20.45,Default,,0,0,0,,It's not a simulation.
+Dialogue: 0,0:06:20.53,0:06:24.01,Default,,0,0,0,,So, concentrate,\Nrelax and stay focused.
+Dialogue: 0,0:06:24.09,0:06:26.41,Default,,0,0,0,,I wish you all the best of luck.
+Dialogue: 0,0:06:32.65,0:06:34.93,Default,,0,0,0,,Our fate is in their hands.
+Dialogue: 0,0:06:42.09,0:06:44.05,Default,,0,0,0,,Domino is freezing cold!
+Dialogue: 0,0:06:44.13,0:06:45.33,Default,,0,0,0,,Brr...It sure is.
+Dialogue: 0,0:06:53.53,0:06:56.05,Default,,0,0,0,,We've got to find\Nthe Royal Palace and fast
+Dialogue: 0,0:06:56.13,0:06:57.61,Default,,0,0,0,,or else...
+Dialogue: 0,0:06:57.69,0:07:00.57,Default,,0,0,0,,we'll end up frozen stiff.\NCome on, girls!
+Dialogue: 0,0:07:29.69,0:07:31.57,Default,,0,0,0,,Ahh! If only I had my powers.
+Dialogue: 0,0:07:31.65,0:07:33.05,Default,,0,0,0,,Bloom, don't worry about it!
+Dialogue: 0,0:07:33.13,0:07:35.57,Default,,0,0,0,,It doesn't look like\Nwe have much further to travel.
+Dialogue: 0,0:07:35.65,0:07:38.21,Default,,0,0,0,,I've analyzed the topography\Nof the region.
+Dialogue: 0,0:07:38.29,0:07:40.93,Default,,0,0,0,,You see the flat area on the map?
+Dialogue: 0,0:07:41.01,0:07:43.97,Default,,0,0,0,,I believe that\Nthis is your Royal Palace!
+Dialogue: 0,0:07:44.05,0:07:46.41,Default,,0,0,0,,Oh, Tecna! You're so great!
+Dialogue: 0,0:08:01.17,0:08:03.57,Default,,0,0,0,,A DRONING NOISE
+Dialogue: 0,0:08:18.21,0:08:19.77,Default,,0,0,0,,Hang on a second!
+Dialogue: 0,0:08:19.85,0:08:23.61,Default,,0,0,0,,The climate's totally off-kilter.\NMother nature's not happy.
+Dialogue: 0,0:08:23.69,0:08:26.21,Default,,0,0,0,,I know.\NThe wind doesn't sound right.
+Dialogue: 0,0:08:26.29,0:08:27.93,Default,,0,0,0,,It's full of anger.
+Dialogue: 0,0:08:37.09,0:08:38.49,Default,,0,0,0,,Come on, girls!
+Dialogue: 0,0:08:38.57,0:08:40.05,Default,,0,0,0,,Cheer up!
+Dialogue: 0,0:08:40.13,0:08:43.37,Default,,0,0,0,,Ahh... I can't see where I'm going!
+Dialogue: 0,0:09:00.01,0:09:01.17,Default,,0,0,0,,I hope your presence here
+Dialogue: 0,0:09:01.25,0:09:03.85,Default,,0,0,0,,is not another one\Nof those witches' tricks!
+Dialogue: 0,0:09:03.93,0:09:07.53,Default,,0,0,0,,Oh no! We're scared.\NWe need your help. Hmm ah...
+Dialogue: 0,0:09:07.61,0:09:10.37,Default,,0,0,0,,- Quack!\N- Please.
+Dialogue: 0,0:09:10.45,0:09:12.65,Default,,0,0,0,,Should I trust you?
+Dialogue: 0,0:09:12.73,0:09:14.45,Default,,0,0,0,,Yes, you should. Absolutely.
+Dialogue: 0,0:09:14.53,0:09:15.69,Default,,0,0,0,,We're your friends now.
+Dialogue: 0,0:09:15.77,0:09:19.93,Default,,0,0,0,,Icy, Darcy and Stormy\Nare mega, ultra bad news!
+Dialogue: 0,0:09:20.01,0:09:22.65,Default,,0,0,0,,They'll never forgive us\Nfor deserting them!
+Dialogue: 0,0:09:22.73,0:09:24.85,Default,,0,0,0,,Ahem-hem...
+Dialogue: 0,0:09:24.93,0:09:26.73,Default,,0,0,0,,Saladin, you surprise me!
+Dialogue: 0,0:09:26.81,0:09:29.73,Default,,0,0,0,,I didn't know you liked\Nto entertain traitors!
+Dialogue: 0,0:09:29.81,0:09:31.81,Default,,0,0,0,,THE TRIX CHUCKLE
+Dialogue: 0,0:09:31.89,0:09:35.41,Default,,0,0,0,,You've chosen to side with the enemy,\Nhaven't you?
+Dialogue: 0,0:09:35.49,0:09:39.33,Default,,0,0,0,,Obviously, you don't know\Nwhat's good for you...
+Dialogue: 0,0:09:39.41,0:09:41.81,Default,,0,0,0,,You crazy witches!
+Dialogue: 0,0:09:53.37,0:09:54.73,Default,,0,0,0,,Young men,
+Dialogue: 0,0:09:54.81,0:09:57.05,Default,,0,0,0,,the situation is serious.
+Dialogue: 0,0:09:58.73,0:10:00.93,Default,,0,0,0,,The time has come...
+Dialogue: 0,0:10:01.01,0:10:03.01,Default,,0,0,0,,to do battle.
+Dialogue: 0,0:10:05.25,0:10:06.73,Default,,0,0,0,,Are you ready?
+Dialogue: 0,0:10:06.81,0:10:08.45,Default,,0,0,0,,ALL: Yes, sir!
+Dialogue: 0,0:10:08.53,0:10:09.69,Default,,0,0,0,,We're ready!
+Dialogue: 0,0:10:09.77,0:10:12.57,Default,,0,0,0,,On no account\Nmust we let the witches win!
+Dialogue: 0,0:10:12.65,0:10:14.05,Default,,0,0,0,,- Hmm.\N- Huh?
+Dialogue: 0,0:10:16.21,0:10:21.25,Default,,0,0,0,,#DRAMATIC MUSIC
+Dialogue: 0,0:10:25.53,0:10:27.13,Default,,0,0,0,,STORMY CACKLES
+Dialogue: 0,0:10:40.73,0:10:42.61,Default,,0,0,0,,FEARFUL GASPS
+Dialogue: 0,0:10:44.41,0:10:46.05,Default,,0,0,0,,THE SPECIALIST GROWLS
+Dialogue: 0,0:10:48.33,0:10:50.61,Default,,0,0,0,,SHOCKED GASPS
+Dialogue: 0,0:10:55.57,0:10:58.93,Default,,0,0,0,,THE MONSTER ROARS
+Dialogue: 0,0:11:03.41,0:11:05.33,Default,,0,0,0,,This is it. The time has come.
+Dialogue: 0,0:11:05.41,0:11:08.77,Default,,0,0,0,,Take up your positions.
+Dialogue: 0,0:11:10.49,0:11:13.33,Default,,0,0,0,,Argh. Yah!
+Dialogue: 0,0:11:19.53,0:11:21.17,Default,,0,0,0,,Ah!
+Dialogue: 0,0:11:21.25,0:11:25.17,Default,,0,0,0,,SOUNDS OF COMBAT
+Dialogue: 0,0:11:27.37,0:11:29.97,Default,,0,0,0,,GRUNTING
+Dialogue: 0,0:11:40.57,0:11:42.61,Default,,0,0,0,,SOUNDS OF COMBAT
+Dialogue: 0,0:11:57.61,0:12:00.41,Default,,0,0,0,,THE MONSTERS ROAR LOUDLY
+Dialogue: 0,0:12:03.65,0:12:05.41,Default,,0,0,0,,More of them are showing up!
+Dialogue: 0,0:12:39.81,0:12:42.05,Default,,0,0,0,,Watch out!
+Dialogue: 0,0:12:42.13,0:12:43.77,Default,,0,0,0,,Look behind you!
+Dialogue: 0,0:12:54.33,0:12:59.29,Default,,0,0,0,,ROARING AND SCREAMING
+Dialogue: 0,0:13:23.01,0:13:25.57,Default,,0,0,0,,Look at them!\NWhy do they even bother!
+Dialogue: 0,0:13:25.65,0:13:28.49,Default,,0,0,0,,Puny, worthless gnats!
+Dialogue: 0,0:13:28.57,0:13:31.09,Default,,0,0,0,,We are invincible!
+Dialogue: 0,0:13:42.81,0:13:44.29,Default,,0,0,0,,KNUT ROARS ANGRILY
+Dialogue: 0,0:13:50.69,0:13:53.17,Default,,0,0,0,,Hey, big guy! Thanks a lot!
+Dialogue: 0,0:14:01.93,0:14:06.57,Default,,0,0,0,,Ah! Larim atreum. Solis negatum!
+Dialogue: 0,0:14:06.65,0:14:08.29,Default,,0,0,0,,Ore et lestat!
+Dialogue: 0,0:14:08.37,0:14:11.09,Default,,0,0,0,,Pateam latema!
+Dialogue: 0,0:14:18.69,0:14:20.37,Default,,0,0,0,,Shatem retuum.
+Dialogue: 0,0:14:20.45,0:14:21.49,Default,,0,0,0,,THE MONSTERS GROWL
+Dialogue: 0,0:14:21.57,0:14:23.81,Default,,0,0,0,,Go away, creatures of evil!
+Dialogue: 0,0:14:23.89,0:14:26.69,Default,,0,0,0,,Depart from Red Fountain!
+Dialogue: 0,0:14:28.81,0:14:31.41,Default,,0,0,0,,SALADIN SIGHS WITH RELIEF
+Dialogue: 0,0:14:31.49,0:14:33.37,Default,,0,0,0,,Ohh! Uh!
+Dialogue: 0,0:14:34.45,0:14:36.89,Default,,0,0,0,,ICY CACKLES
+Dialogue: 0,0:14:38.53,0:14:40.61,Default,,0,0,0,,Grr argh...
+Dialogue: 0,0:14:47.65,0:14:51.05,Default,,0,0,0,,THE DRAGONS SCREECH
+Dialogue: 0,0:15:12.77,0:15:15.69,Default,,0,0,0,,Oh no! The stables are on fire!
+Dialogue: 0,0:15:32.93,0:15:34.29,Default,,0,0,0,,THE TRIX LAUGH
+Dialogue: 0,0:15:38.01,0:15:40.53,Default,,0,0,0,,You're wasting your time, Saladin.
+Dialogue: 0,0:15:40.61,0:15:42.49,Default,,0,0,0,,Hh grrr...
+Dialogue: 0,0:15:42.57,0:15:45.77,Default,,0,0,0,,You'll never be able\Nto save your school, old man!
+Dialogue: 0,0:15:45.85,0:15:47.45,Default,,0,0,0,,Yah!
+Dialogue: 0,0:16:02.69,0:16:04.77,Default,,0,0,0,,Ah! Strategic withdrawal!
+Dialogue: 0,0:16:04.85,0:16:06.89,Default,,0,0,0,,Everyone to their battleship!
+Dialogue: 0,0:16:06.97,0:16:09.45,Default,,0,0,0,,THE TRIX SNIGGER
+Dialogue: 0,0:16:37.53,0:16:40.49,Default,,0,0,0,,THE TRIX LAUGH EVILLY
+Dialogue: 0,0:16:40.57,0:16:41.85,Default,,0,0,0,,Weren't we just great?!
+Dialogue: 0,0:16:41.93,0:16:44.45,Default,,0,0,0,,- We totally sent them flying!\N- We rule!
+Dialogue: 0,0:16:44.53,0:16:47.41,Default,,0,0,0,,Ah, but we're not done yet, sisters!
+Dialogue: 0,0:16:47.49,0:16:49.77,Default,,0,0,0,,The best is yet to come!
+Dialogue: 0,0:17:10.01,0:17:13.69,Default,,0,0,0,,G-girls, I th-think we should\Nm-make a run for it. Look!
+Dialogue: 0,0:17:13.77,0:17:15.29,Default,,0,0,0,,Hmmm?
+Dialogue: 0,0:17:18.81,0:17:20.73,Default,,0,0,0,,FRIGHTENED GASPS
+Dialogue: 0,0:17:22.21,0:17:26.21,Default,,0,0,0,,ALL SCREAM
+Dialogue: 0,0:17:38.85,0:17:40.73,Default,,0,0,0,,Let's get outta here now.
+Dialogue: 0,0:17:40.81,0:17:43.21,Default,,0,0,0,,SCARED PANTING
+Dialogue: 0,0:17:53.09,0:17:54.33,Default,,0,0,0,,THE MONSTER ROARS
+Dialogue: 0,0:17:54.41,0:17:56.37,Default,,0,0,0,,PANICKED SCREAMS
+Dialogue: 0,0:18:04.45,0:18:06.45,Default,,0,0,0,,STELLA PANTS AND GASPS
+Dialogue: 0,0:18:14.85,0:18:17.05,Default,,0,0,0,,It's okay. I'll deal with him,\NBloom!
+Dialogue: 0,0:18:17.13,0:18:20.25,Default,,0,0,0,,Magic Winx!
+Dialogue: 0,0:18:20.33,0:18:24.69,Default,,0,0,0,,#WINX THEME
+Dialogue: 0,0:18:35.77,0:18:38.13,Default,,0,0,0,,Alright, now we'll see\Nif you can take the heat!
+Dialogue: 0,0:18:38.21,0:18:39.37,Default,,0,0,0,,Yah!
+Dialogue: 0,0:18:39.45,0:18:41.01,Default,,0,0,0,,THE MONSTER ROARS
+Dialogue: 0,0:18:41.09,0:18:43.73,Default,,0,0,0,,ROARING
+Dialogue: 0,0:18:58.65,0:19:01.05,Default,,0,0,0,,Okay, I really don't like\Nwhere this is going.
+Dialogue: 0,0:19:01.13,0:19:03.17,Default,,0,0,0,,He's incredibly strong!
+Dialogue: 0,0:19:09.29,0:19:10.81,Default,,0,0,0,,Hoh!
+Dialogue: 0,0:19:10.89,0:19:13.25,Default,,0,0,0,,Girls! Watch out!
+Dialogue: 0,0:19:13.33,0:19:14.77,Default,,0,0,0,,Hoh.
+Dialogue: 0,0:19:16.05,0:19:17.45,Default,,0,0,0,,Ahh! Bloom!
+Dialogue: 0,0:19:19.01,0:19:20.57,Default,,0,0,0,,FRIGHTENED GASPS
+Dialogue: 0,0:19:22.21,0:19:24.81,Default,,0,0,0,,BLOOM SCREAMS
+Dialogue: 0,0:19:24.89,0:19:26.93,Default,,0,0,0,,- Hh. Bloom!\N- Aah...
+Dialogue: 0,0:19:27.01,0:19:28.33,Default,,0,0,0,,ALL: Bloom!
+Dialogue: 0,0:19:30.25,0:19:31.85,Default,,0,0,0,,Hh... Oh no!
+Dialogue: 0,0:19:31.93,0:19:33.29,Default,,0,0,0,,Huh!
+Dialogue: 0,0:19:42.01,0:19:44.01,Default,,0,0,0,,Goodbye, Bloom!
+Dialogue: 0,0:20:24.69,0:20:26.61,Default,,0,0,0,,Alfea hasn't yet come under attack.
+Dialogue: 0,0:20:26.69,0:20:29.17,Default,,0,0,0,,We'll be able\Nto reorganize our troops here...
+Dialogue: 0,0:20:32.53,0:20:35.73,Default,,0,0,0,,Come on in, young men.\NWe'll help you get settled.
+Dialogue: 0,0:20:37.21,0:20:38.65,Default,,0,0,0,,Thank you, Faragonda.
+Dialogue: 0,0:20:38.73,0:20:41.17,Default,,0,0,0,,The situation is critical.
+Dialogue: 0,0:20:41.25,0:20:43.73,Default,,0,0,0,,Red Fountain has been destroyed.
+Dialogue: 0,0:20:43.81,0:20:46.85,Default,,0,0,0,,The magic dimension's fortress\Nlays in ruins.
+Dialogue: 0,0:20:46.93,0:20:49.29,Default,,0,0,0,,Their magical arsenal\Nis astronomical.
+Dialogue: 0,0:20:49.37,0:20:51.17,Default,,0,0,0,,We had to withdraw.
+Dialogue: 0,0:20:52.29,0:20:54.97,Default,,0,0,0,,At least,\Nhere everyone is safe and sound.
+Dialogue: 0,0:20:55.05,0:20:57.57,Default,,0,0,0,,Yes, but unfortunately...
+Dialogue: 0,0:20:57.65,0:21:01.65,Default,,0,0,0,,I fear that this war\Nis only just beginning.
+Dialogue: 0,0:21:05.01,0:21:07.25,Default,,0,0,0,,In the next episode:
+Dialogue: 0,0:21:07.33,0:21:10.77,Default,,0,0,0,,what is hidden in the mysterious\Ntwisting corridors of Domino?
+Dialogue: 0,0:21:10.85,0:21:12.69,Default,,0,0,0,,Where is Bloom?
+Dialogue: 0,0:21:12.77,0:21:15.93,Default,,0,0,0,,What happened to the amazing castle\Nthat is now lifeless?
+Dialogue: 0,0:21:16.01,0:21:18.09,Default,,0,0,0,,Will the Winx be able\Nto find their friend?
+Dialogue: 0,0:21:18.17,0:21:20.69,Default,,0,0,0,,Will they be able to help her\Nget the Dragon's Flame back
+Dialogue: 0,0:21:20.77,0:21:23.69,Default,,0,0,0,,and defeat the icy army\Ncreated by the Trix?

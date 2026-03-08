@@ -1,0 +1,8 @@
+Video URL:
+https://manhunte3r680.github.io/player/?list=https://raw.githubusercontent.com/manhunte3r680/5c7429e89c21dd68/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://manhunte3r680.github.io/player/?list=https://raw.githubusercontent.com/manhunte3r680/5c7429e89c21dd68/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/f7d0f611b80727c5e3292511844c3cce.ass
